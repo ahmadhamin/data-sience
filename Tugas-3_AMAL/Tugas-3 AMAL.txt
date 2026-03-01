@@ -1,0 +1,11 @@
+Buatlah rangkaian node topic detection dengan sumber data dari RSS feed dengan ketentuan
+
+1. jumlah link URL RSS minimal 3 link
+
+2. Pilihan topik dari semua link harus sama, misalnya jika politik maka semua politik, jika olahraga maka semua olahraga dst.
+
+3. Pilihan topik bebas
+
+4. atur agar tampilan visual hasil sedemikian rapih dan mudah dipahami.
+
+Simpan Workflow yang sudah jadi dan sukses dengan nama: namaAnda Tugas-3 AMAL.knwf, kemudian upload ke LMS baru 
